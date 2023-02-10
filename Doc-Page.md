@@ -103,7 +103,7 @@ await app.listen({ hostname: "0.0.0.0", port: 80 });
 
 ![](https://github.com/nossas/campaigns-cloudfront/blob/main/7.png)
 
-### Referências**:**
+### Referências:
 
 [Amazon CloudFront - Rede de entrega de conteúdo - AWS](https://aws.amazon.com/pt/cloudfront/)
 
