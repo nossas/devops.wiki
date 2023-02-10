@@ -1,13 +1,13 @@
 # Passo a passo para escalar uma campanha usando CloudFront
 
-![cloudfront.png](Passo%20a%20passo%20para%20escalar%20uma%20campanha%20usando%20Clo%2013bf57de7d2a4b1cb8339cde68028927/cloudfront.png)
+![](https://github.com/nossas/campaigns-cloudfront/blob/main/cloudfrontmap.png)
 
 ## **Criar ou Escolher a instância EC2:**
 
 - Para rodar o proxy da campanha com o deno, [criamos uma instância](https://us-east-1.console.aws.amazon.com/ec2/home?region=us-east-1#Instances:instanceState=running)
  na AWS EC2 com configurações básicas:
 
-![doc1.png](Passo%20a%20passo%20para%20escalar%20uma%20campanha%20usando%20Clo%2013bf57de7d2a4b1cb8339cde68028927/doc1.png)
+![](https://github.com/nossas/campaigns-cloudfront/blob/main/1.png)
 
 - Plataforma: Ubuntu
 - [Tipo de Instância](https://aws.amazon.com/pt/ec2/instance-types/) recomendada: as do tipo T, sobretudo a T4
@@ -76,8 +76,7 @@ await app.listen({ hostname: "0.0.0.0", port: 80 });
 - No Serviço AWS Certificate Manager, criar um certificado para o domínio da campanha com validação DNS (utilizar as configurações padrão)
 - Se atentar para incluir um domínio sem e um com o asterisco, como na imagem abaixo
 - Acessar o certificado e clicar em Criar registros no Route53 para validar
-
-![Untitled](Passo%20a%20passo%20para%20escalar%20uma%20campanha%20usando%20Clo%2013bf57de7d2a4b1cb8339cde68028927/Untitled.png)
+![](https://github.com/nossas/campaigns-cloudfront/blob/main/1.png)
 
 ## **Configurar o CloudFront:**
 
@@ -85,24 +84,24 @@ await app.listen({ hostname: "0.0.0.0", port: 80 });
 - O Origin domain é o ***DNS IPv4 público da instância EC2** (é só olhar no card dela)*
 - Configurar a opção **Default cache behavior→Viewer→Viewer protocol policy** para *Redirect HTTP to HTTPS*
 
-![Untitled](Passo%20a%20passo%20para%20escalar%20uma%20campanha%20usando%20Clo%2013bf57de7d2a4b1cb8339cde68028927/Untitled%201.png)
+![](https://github.com/nossas/campaigns-cloudfront/blob/main/3.png)
 
-![Untitled](Passo%20a%20passo%20para%20escalar%20uma%20campanha%20usando%20Clo%2013bf57de7d2a4b1cb8339cde68028927/Untitled%202.png)
+![](https://github.com/nossas/campaigns-cloudfront/blob/main/4.png)
 
 - Configurar *Alternate domain name* para o domínio da campanha
 
-![Untitled](Passo%20a%20passo%20para%20escalar%20uma%20campanha%20usando%20Clo%2013bf57de7d2a4b1cb8339cde68028927/Untitled%203.png)
+![](https://github.com/nossas/campaigns-cloudfront/blob/main/5.png)
 
 - Configurar o *Custom SSL certificate* para o certificado gerado na AWS
 
-![Untitled](Passo%20a%20passo%20para%20escalar%20uma%20campanha%20usando%20Clo%2013bf57de7d2a4b1cb8339cde68028927/Untitled%204.png)
+![](https://github.com/nossas/campaigns-cloudfront/blob/main/6.png)
 
 ## **Configurar domínio no Route53**
 
 - Nas zonas hospedadas do Route53, editar o registro A para apontar para o CloudFront configurado
 - Ativar o botão alias para distribuição do CloudFront e inserir o Distribution domain name
 
-![Untitled](Passo%20a%20passo%20para%20escalar%20uma%20campanha%20usando%20Clo%2013bf57de7d2a4b1cb8339cde68028927/Untitled%205.png)
+![](https://github.com/nossas/campaigns-cloudfront/blob/main/7.png)
 
 ### Referências**:**
 
