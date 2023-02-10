@@ -1,4 +1,3 @@
-# Passo a passo para escalar uma campanha usando CloudFront
 
 ![](https://github.com/nossas/campaigns-cloudfront/blob/main/cloudfrontmap.png)
 
