@@ -99,7 +99,7 @@ await app.listen({ hostname: "0.0.0.0", port: 80 });
 ## **Configurar domínio no Route53**
 
 - Nas zonas hospedadas do Route53, editar o registro A para apontar para o CloudFront configurado
-- Ativar o botão alias para distribuição do CloudFront e inserir o Distribution domain name
+- Ativar o botão alias para distribuição do CloudFront e inserir o Distribution domain name obtido no Cloudfront
 
 ![](https://github.com/nossas/campaigns-cloudfront/blob/main/7.png)
 
