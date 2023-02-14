@@ -75,7 +75,7 @@ await app.listen({ hostname: "0.0.0.0", port: 80 });
 - No Serviço AWS Certificate Manager, criar um certificado para o domínio da campanha com validação DNS (utilizar as configurações padrão)
 - Se atentar para incluir um domínio sem e um com o asterisco, como na imagem abaixo
 - Acessar o certificado e clicar em Criar registros no Route53 para validar
-![](https://github.com/nossas/campaigns-cloudfront/blob/main/certificate.png)
+![](https://github.com/nossas/campaigns-cloudfront/blob/main/)
 ![](https://github.com/nossas/campaigns-cloudfront/blob/main/2.png)
 
 ## **Configurar o CloudFront:**
