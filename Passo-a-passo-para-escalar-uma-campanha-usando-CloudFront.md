@@ -88,10 +88,11 @@ await app.listen({ hostname: "0.0.0.0", port: 80 });
 
 ![](https://github.com/nossas/campaigns-cloudfront/blob/main/4.png)
 
-### Gerenciar o tempo de permanência do conteúdo no cache (expiração)
-Para garantir que a equipe de campanhas possa fazer alterações na página e que elas sejam refletidas em pouco tempo na página, precisamos diminuir o tempo em que o Cloudfront volta a fazer requisições à página para buscar novas atualizações de conteúdo. Para isso, na seção Cache **Key and origin requests**:
-*selecionar a opção **Legacy cache settings** e Object caching -> **Customize**
-*em seguida diminuir o TTL, em segundos. 
+### **Gerenciar o tempo de permanência do conteúdo no cache (expiração):**
+
+Para garantir que a equipe de campanhas possa fazer alterações na página e que elas sejam refletidas em pouco tempo na página, precisamos diminuir o tempo que o Cloudfront volta a fazer requisições à página para buscar novas atualizações de conteúdo. Para isso, na seção **Cache Key and origin requests**:
+- selecionar a opção **Legacy cache settings** e Object caching -> **Customize**
+- diminuir o tempo **TTL**. 
 obs: No caso das páginas de campanhas, como é mostrado na imagem abaixo, alteramos pra **dois segundos**. Em páginas onde não há mudanças frequentes, é interessante permanecer com o TTL padrão para que a performance da página seja a maior possível.
 
 ![](https://github.com/nossas/campaigns-cloudfront/blob/main/cache.png)
