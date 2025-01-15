@@ -22,16 +22,27 @@ Refere-se às práticas para organizar e nomear branches no repositório Git. É
 - Padrões de nomenclatura. Exemplo: `feature/nome-da-feature`, `hotfix/id-do-bug`
 - Fluxos de trabalho para integração: [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow)
 
-# Deploy
+# Deployment
 
-- Docker e Docker Compose
-- Portainer e orquestração de containers
-- Terraform infra-as-code
+## Docker e Docker Compose
+
+- Docker é utilizado para criar imagens que facilitam a publicação da aplicação na infraestrutura.
+- Docker Compose é utilizado para simular o ambiente / stack necessário para sua aplicação localmente.
+- Dentro do repositório [nossas/devops](https://github.com/nossas/devops), um outro arquivo docker compose será utilizado para definir o stack de serviços junto a sua aplicação.
+
+## Portainer
+
+- Interface gráfica para facilitar o gerenciamento de Docker Containers entre hosts / instâncias.
+
+## Terraform
+
+- Gerenciar e documentar a infraestrutura como código.
+- Sempre que houver necessidade de manutenção na infraestrutura isso deve ser refletido no código.
 
 # Contribuição
 
 - Nomeação de Branches
 - Pull Request (Padrões e Definições, Semantic Pull Requests)
 - Automação com GitHub Actions (Testes, Lint, Commitlint, etc.)
-- Revisão e Aprovação do Pull Request
+- Revisão (Envolvidos) e Aprovação do Pull Request
 - Merge do Pull Request
