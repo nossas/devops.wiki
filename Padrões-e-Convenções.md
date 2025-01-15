@@ -22,7 +22,13 @@ Refere-se às práticas para organizar e nomear branches no repositório Git. É
 - Padrões de nomenclatura. Exemplo: `feature/nome-da-feature`, `hotfix/id-do-bug`
 - Fluxos de trabalho para integração: [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow)
 
-## Contribuição
+# Deploy
+
+- Docker e Docker Compose
+- Portainer e orquestração de containers
+- Terraform infra-as-code
+
+# Contribuição
 
 - Nomeação de Branches
 - Pull Request (Padrões e Definições, Semantic Pull Requests)
