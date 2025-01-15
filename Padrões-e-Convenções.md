@@ -36,7 +36,7 @@ Refere-se às práticas para organizar e nomear branches no repositório Git. É
 
 ## Terraform
 
-- Gerenciar e documentar a infraestrutura como código.
+- Gerenciar e documentar a infraestrutura de hosts como código.
 - Sempre que houver necessidade de manutenção na infraestrutura isso deve ser refletido no código.
 
 # Contribuição
