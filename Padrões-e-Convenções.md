@@ -20,7 +20,12 @@ Refere-se às práticas para organizar e nomear branches no repositório Git. É
 
 - Estrutura de branches principais: `main`, `hotfix`, `feature` e `release`
 - Padrões de nomenclatura. Exemplo: `feature/nome-da-feature`, `hotfix/id-do-bug`
-- Fluxos de trabalho para integração: ??
+- Fluxos de trabalho para integração: [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow)
 
-# TODO
-- [ ] Definir fluxo de trabalho adequado para o NOSSAS
+## Contribuição
+
+- Nomeação de Branches
+- Pull Request (Padrões e Definições, Semantic Pull Requests)
+- Automação com GitHub Actions (Testes, Lint, Commitlint, etc.)
+- Revisão e Aprovação do Pull Request
+- Merge do Pull Request
